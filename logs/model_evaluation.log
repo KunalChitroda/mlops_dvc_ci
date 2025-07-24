@@ -1,0 +1,5 @@
+2025-07-24 08:10:48,224 - model_evaluation - DEBUG - Parameters retrieved from params.yaml
+2025-07-24 08:10:48,335 - model_evaluation - DEBUG - Model loaded from ./model/model.pkl
+2025-07-24 08:10:48,357 - model_evaluation - DEBUG - Test Data Loaded from ./data/processed/test_tfidf.csv
+2025-07-24 08:10:48,368 - model_evaluation - DEBUG - Model Evaluation are accuracy: 0.963899 , precision : 0.875000, recall : 0.750000, auc: 0.868976
+2025-07-24 08:10:48,936 - model_evaluation - DEBUG - Metrics save to reports/metrics.json

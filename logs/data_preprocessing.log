@@ -1,0 +1,111 @@
+2025-07-24 08:04:23,788 - data_preprocessing - DEBUG - Data Loaded Properly.
+2025-07-24 08:04:23,788 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-07-24 08:04:23,792 - data_preprocessing - DEBUG - Target Column Encoded.
+2025-07-24 08:04:23,799 - data_preprocessing - DEBUG - Duplicate Removed
+2025-07-24 08:04:23,800 - data_preprocessing - ERROR - Error during text preprocessing: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - '/home/kunal/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/share/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/lib/nltk_data'
+    - '/usr/share/nltk_data'
+    - '/usr/local/share/nltk_data'
+    - '/usr/lib/nltk_data'
+    - '/usr/local/lib/nltk_data'
+**********************************************************************
+
+2025-07-24 08:04:23,801 - data_preprocessing - ERROR - Failed to complete preprocesing: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - '/home/kunal/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/share/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/lib/nltk_data'
+    - '/usr/share/nltk_data'
+    - '/usr/local/share/nltk_data'
+    - '/usr/lib/nltk_data'
+    - '/usr/local/lib/nltk_data'
+**********************************************************************
+
+2025-07-24 08:05:16,674 - data_preprocessing - DEBUG - Data Loaded Properly.
+2025-07-24 08:05:16,674 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-07-24 08:05:16,675 - data_preprocessing - DEBUG - Target Column Encoded.
+2025-07-24 08:05:16,678 - data_preprocessing - DEBUG - Duplicate Removed
+2025-07-24 08:05:16,680 - data_preprocessing - ERROR - Error during text preprocessing: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - '/home/kunal/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/share/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/lib/nltk_data'
+    - '/usr/share/nltk_data'
+    - '/usr/local/share/nltk_data'
+    - '/usr/lib/nltk_data'
+    - '/usr/local/lib/nltk_data'
+**********************************************************************
+
+2025-07-24 08:05:16,680 - data_preprocessing - ERROR - Failed to complete preprocesing: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - '/home/kunal/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/share/nltk_data'
+    - '/home/kunal/anaconda3/envs/mlops/lib/nltk_data'
+    - '/usr/share/nltk_data'
+    - '/usr/local/share/nltk_data'
+    - '/usr/lib/nltk_data'
+    - '/usr/local/lib/nltk_data'
+**********************************************************************
+
+2025-07-24 08:07:02,873 - data_preprocessing - DEBUG - Data Loaded Properly.
+2025-07-24 08:07:02,874 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-07-24 08:07:02,879 - data_preprocessing - DEBUG - Target Column Encoded.
+2025-07-24 08:07:02,888 - data_preprocessing - DEBUG - Duplicate Removed
+2025-07-24 08:07:06,102 - data_preprocessing - DEBUG - Text Column Transformed.
+2025-07-24 08:07:06,103 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-07-24 08:07:06,104 - data_preprocessing - DEBUG - Target Column Encoded.
+2025-07-24 08:07:06,112 - data_preprocessing - DEBUG - Duplicate Removed
+2025-07-24 08:07:06,223 - data_preprocessing - DEBUG - Text Column Transformed.
+2025-07-24 08:07:06,224 - data_preprocessing - DEBUG - Data Transformed Correctly
+2025-07-24 08:07:06,259 - data_preprocessing - DEBUG - Processed Data is Saved: ./data/interim

@@ -1,0 +1,4 @@
+2025-07-24 07:56:54,283 - data_ingestion - DEBUG - Parameters retrieved from params.yaml -
+2025-07-24 07:56:54,595 - data_ingestion - DEBUG - Data loaded from https://raw.githubusercontent.com/vikashishere/Datasets/main/spam.csv -
+2025-07-24 07:56:54,601 - data_ingestion - DEBUG - Data Preproccesing Completed -
+2025-07-24 07:56:54,725 - data_ingestion - DEBUG - Train and Test data saved: ./data/raw -
