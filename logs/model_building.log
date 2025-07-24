@@ -4,3 +4,15 @@
 2025-07-24 08:09:55,141 - model_building - DEBUG - Model training starred with 4922 samples
 2025-07-24 08:09:55,368 - model_building - DEBUG - Training Completed
 2025-07-24 08:09:55,397 - model_building - DEBUG - Model saved to model/model.pkl
+2025-07-24 08:17:11,538 - model_building - DEBUG - Parameters retrieved from <_io.TextIOWrapper name='params.yaml' mode='r' encoding='UTF-8'>
+2025-07-24 08:17:11,582 - model_building - DEBUG - Data loaded from ./data/processed/train_tfidf.csv
+2025-07-24 08:17:11,584 - model_building - DEBUG - Intializing RF Model params from {'n_estimators': 60, 'random_state': 5}
+2025-07-24 08:17:11,585 - model_building - DEBUG - Model training starred with 4922 samples
+2025-07-24 08:17:11,822 - model_building - DEBUG - Training Completed
+2025-07-24 08:17:11,866 - model_building - DEBUG - Model saved to model/model.pkl
+2025-07-24 08:26:35,368 - model_building - DEBUG - Parameters retrieved from <_io.TextIOWrapper name='params.yaml' mode='r' encoding='UTF-8'>
+2025-07-24 08:26:35,419 - model_building - DEBUG - Data loaded from ./data/processed/train_tfidf.csv
+2025-07-24 08:26:35,420 - model_building - DEBUG - Intializing RF Model params from {'n_estimators': 1000, 'random_state': 5}
+2025-07-24 08:26:35,421 - model_building - DEBUG - Model training starred with 4152 samples
+2025-07-24 08:26:40,242 - model_building - DEBUG - Training Completed
+2025-07-24 08:26:40,811 - model_building - DEBUG - Model saved to model/model.pkl

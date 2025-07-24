@@ -3,3 +3,13 @@
 2025-07-24 08:10:48,357 - model_evaluation - DEBUG - Test Data Loaded from ./data/processed/test_tfidf.csv
 2025-07-24 08:10:48,368 - model_evaluation - DEBUG - Model Evaluation are accuracy: 0.963899 , precision : 0.875000, recall : 0.750000, auc: 0.868976
 2025-07-24 08:10:48,936 - model_evaluation - DEBUG - Metrics save to reports/metrics.json
+2025-07-24 08:17:13,947 - model_evaluation - DEBUG - Parameters retrieved from params.yaml
+2025-07-24 08:17:14,039 - model_evaluation - DEBUG - Model loaded from ./model/model.pkl
+2025-07-24 08:17:14,048 - model_evaluation - DEBUG - Test Data Loaded from ./data/processed/test_tfidf.csv
+2025-07-24 08:17:14,060 - model_evaluation - DEBUG - Model Evaluation are accuracy: 0.963899 , precision : 0.875000, recall : 0.750000, auc: 0.868976
+2025-07-24 08:17:14,600 - model_evaluation - DEBUG - Metrics save to reports/metrics.json
+2025-07-24 08:26:44,002 - model_evaluation - DEBUG - Parameters retrieved from params.yaml
+2025-07-24 08:26:44,643 - model_evaluation - DEBUG - Model loaded from ./model/model.pkl
+2025-07-24 08:26:44,661 - model_evaluation - DEBUG - Test Data Loaded from ./data/processed/test_tfidf.csv
+2025-07-24 08:26:44,921 - model_evaluation - DEBUG - Model Evaluation are accuracy: 0.951862 , precision : 0.887218, recall : 0.756410, auc: 0.870269
+2025-07-24 08:26:46,074 - model_evaluation - DEBUG - Metrics save to reports/metrics.json

@@ -109,3 +109,25 @@
 2025-07-24 08:07:06,223 - data_preprocessing - DEBUG - Text Column Transformed.
 2025-07-24 08:07:06,224 - data_preprocessing - DEBUG - Data Transformed Correctly
 2025-07-24 08:07:06,259 - data_preprocessing - DEBUG - Processed Data is Saved: ./data/interim
+2025-07-24 08:17:02,765 - data_preprocessing - DEBUG - Data Loaded Properly.
+2025-07-24 08:17:02,765 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-07-24 08:17:02,766 - data_preprocessing - DEBUG - Target Column Encoded.
+2025-07-24 08:17:02,771 - data_preprocessing - DEBUG - Duplicate Removed
+2025-07-24 08:17:06,990 - data_preprocessing - DEBUG - Text Column Transformed.
+2025-07-24 08:17:06,990 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-07-24 08:17:06,991 - data_preprocessing - DEBUG - Target Column Encoded.
+2025-07-24 08:17:06,992 - data_preprocessing - DEBUG - Duplicate Removed
+2025-07-24 08:17:07,097 - data_preprocessing - DEBUG - Text Column Transformed.
+2025-07-24 08:17:07,098 - data_preprocessing - DEBUG - Data Transformed Correctly
+2025-07-24 08:17:07,148 - data_preprocessing - DEBUG - Processed Data is Saved: ./data/interim
+2025-07-24 08:26:27,154 - data_preprocessing - DEBUG - Data Loaded Properly.
+2025-07-24 08:26:27,158 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-07-24 08:26:27,162 - data_preprocessing - DEBUG - Target Column Encoded.
+2025-07-24 08:26:27,167 - data_preprocessing - DEBUG - Duplicate Removed
+2025-07-24 08:26:30,168 - data_preprocessing - DEBUG - Text Column Transformed.
+2025-07-24 08:26:30,169 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-07-24 08:26:30,170 - data_preprocessing - DEBUG - Target Column Encoded.
+2025-07-24 08:26:30,171 - data_preprocessing - DEBUG - Duplicate Removed
+2025-07-24 08:26:30,621 - data_preprocessing - DEBUG - Text Column Transformed.
+2025-07-24 08:26:30,622 - data_preprocessing - DEBUG - Data Transformed Correctly
+2025-07-24 08:26:30,652 - data_preprocessing - DEBUG - Processed Data is Saved: ./data/interim
