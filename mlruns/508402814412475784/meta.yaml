@@ -1,0 +1,6 @@
+artifact_location: file:///mnt/c/Users/kunal/OneDrive/Desktop/mlops_dvc_aws/mlruns/508402814412475784
+creation_time: 1754552744550
+experiment_id: '508402814412475784'
+last_update_time: 1754552744550
+lifecycle_stage: active
+name: Spam-Classifier-Pipeline

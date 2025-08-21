@@ -16,3 +16,18 @@
 2025-07-24 08:26:35,421 - model_building - DEBUG - Model training starred with 4152 samples
 2025-07-24 08:26:40,242 - model_building - DEBUG - Training Completed
 2025-07-24 08:26:40,811 - model_building - DEBUG - Model saved to model/model.pkl
+2025-08-07 07:45:47,875 - model_building - DEBUG - Parameters retrieved from <_io.TextIOWrapper name='params.yaml' mode='r' encoding='UTF-8'>
+2025-08-07 07:45:48,017 - model_building - ERROR - Failed to build model module 'mlflow' has no attribute 'Log_params'
+2025-08-07 07:46:32,980 - model_building - DEBUG - Parameters retrieved from <_io.TextIOWrapper name='params.yaml' mode='r' encoding='UTF-8'>
+2025-08-07 07:46:33,335 - model_building - DEBUG - Data loaded from ./data/processed/train_tfidf.csv
+2025-08-07 07:46:33,341 - model_building - DEBUG - Intializing RF Model params from {'n_estimators': 1000, 'random_state': 5}
+2025-08-07 07:46:33,343 - model_building - DEBUG - Model training starred with 4152 samples
+2025-08-07 07:46:36,831 - model_building - DEBUG - Training Completed
+2025-08-07 07:46:38,200 - model_building - DEBUG - Model saved to model/model.pkl
+2025-08-07 07:46:38,364 - model_building - ERROR - Failed to build model module 'mlflow.sklearn' has no attribute 'Log_model'
+2025-08-07 07:47:54,041 - model_building - DEBUG - Parameters retrieved from <_io.TextIOWrapper name='params.yaml' mode='r' encoding='UTF-8'>
+2025-08-07 07:47:54,272 - model_building - DEBUG - Data loaded from ./data/processed/train_tfidf.csv
+2025-08-07 07:47:54,275 - model_building - DEBUG - Intializing RF Model params from {'n_estimators': 1000, 'random_state': 5}
+2025-08-07 07:47:54,276 - model_building - DEBUG - Model training starred with 4152 samples
+2025-08-07 07:47:58,028 - model_building - DEBUG - Training Completed
+2025-08-07 07:47:59,109 - model_building - DEBUG - Model saved to model/model.pkl

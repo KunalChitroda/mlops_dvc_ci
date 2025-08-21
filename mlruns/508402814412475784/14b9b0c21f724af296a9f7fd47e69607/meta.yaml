@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/kunal/OneDrive/Desktop/mlops_dvc_aws/mlruns/508402814412475784/14b9b0c21f724af296a9f7fd47e69607/artifacts
+end_time: 1754552909564
+entry_point_name: ''
+experiment_id: '508402814412475784'
+lifecycle_stage: active
+run_id: 14b9b0c21f724af296a9f7fd47e69607
+run_name: eval
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754552898287
+status: 3
+tags: []
+user_id: kunal

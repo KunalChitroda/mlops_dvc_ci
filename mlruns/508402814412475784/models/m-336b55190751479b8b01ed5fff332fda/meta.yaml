@@ -1,0 +1,10 @@
+artifact_location: file:///mnt/c/Users/kunal/OneDrive/Desktop/mlops_dvc_aws/mlruns/508402814412475784/models/m-336b55190751479b8b01ed5fff332fda/artifacts
+creation_timestamp: 1754552880043
+experiment_id: '508402814412475784'
+last_updated_timestamp: 1754552888030
+model_id: m-336b55190751479b8b01ed5fff332fda
+model_type: null
+name: 39c4334352124a89b97bbc6d6c9cf217
+source_run_id: 39c4334352124a89b97bbc6d6c9cf217
+status: 2
+status_message: null
